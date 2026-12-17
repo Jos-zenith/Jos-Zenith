@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 64" width="800" height="64" role="img" aria-label="Currently exploring"><title>Currently exploring</title><style>
+text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+@keyframes wave1{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+@keyframes wave2{from{transform:translateX(-500px)}to{transform:translateX(0)}}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}5%,22%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes grow{from{transform:scaleX(.25)}to{transform:scaleX(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.9;transform:scale(1.25)}}
+.w1{animation:wave1 14s linear infinite}
+.w2{animation:wave2 20s linear infinite}
+.w3{animation:wave1 28s linear infinite}
+</style>
+<rect x="0" y="52" width="800" height="2" fill="#B4E0E0"/>
+<rect x="0" y="50" width="120" height="6" rx="3" fill="#7BC4C4" style="transform-origin:0 53px;animation:grow 3.2s ease-in-out infinite alternate"/>
+<circle cx="14" cy="22" r="7" fill="#7BC4C4" style="transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite"/>
+<text x="32" y="34" font-size="30" font-weight="800" fill="#12393B">Currently exploring</text></svg>
