@@ -1,263 +1,144 @@
-<!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,50:4338ca,100:06b6d4&text=Zenith%20Joshua%20J&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Product-minded%20Engineer%20%C2%B7%20Applied%20AI%2FML%20%C2%B7%20IoT%20%26%20Systems&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
+<img src="assets/hero.svg" width="100%" alt="Zenith Joshua J, aspiring product manager"/>
 
-<a href="https://github.com/Jos-zenith">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=I+build+tech+around+real+problems.;Then+I+test+the+assumptions+behind+it.;Product+thinking+%2B+engineering+execution.;Building+for+tier-2%2F3+India+%F0%9F%87%AE%F0%9F%87%B3" alt="typing intro"/>
-</a>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-ejoszenith.vercel.app-4338ca?style=for-the-badge&logo=vercel&logoColor=white)](https://ejos-zenith.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zenithjoshua-7178a623a)
-[![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joshuajzenith@gmail.com)
-![Views](https://komarev.com/ghpvc/?username=Jos-zenith&label=Views&color=06b6d4&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ejos--zenith.vercel.app-7BC4C4?style=for-the-badge&logo=vercel&logoColor=12393B&labelColor=12393B)](https://ejos-zenith.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7BC4C4?style=for-the-badge&logo=linkedin&logoColor=12393B&labelColor=12393B)](https://www.linkedin.com/in/zenithjoshua-7178a623a)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-7BC4C4?style=for-the-badge&logo=gmail&logoColor=12393B&labelColor=12393B)](mailto:joshuajzenith@gmail.com)
+![Visitors](https://komarev.com/ghpvc/?username=Jos-zenith&label=Visitors&color=7BC4C4&style=for-the-badge&labelColor=12393B)
 
 </div>
 
-<br/>
+<img src="assets/h-about.svg" width="100%" alt="About"/>
 
-<!-- ============ ABOUT ============ -->
-## 🧭 About Me
-
-Final-year **B.Tech IT** student at **LICET, Chennai**, working in the gap between **product decisions** and **engineering execution**. I take a problem from user research all the way to a shipped, measured prototype, with a focus on **underserved, tier-2/3 Indian contexts**.
-
-```mermaid
-mindmap
-  root((Zenith))
-    Product
-      User research
-      Requirements
-      Metrics
-      Roadmaps
-    Engineering
-      Web apps
-      Applied ML
-      Data pipelines
-    Systems
-      IoT and embedded
-      Edge ML
-      Offline-first
-    Leadership
-      Pattarai
-      GRAIT
-      Turbonites
-```
+Final-year **B.Tech IT** student (2027) at **Loyola-ICAM College of Engineering and Technology (LICET), Chennai**, pursuing **Product Management**. I combine **user research**, **AI/ML builds** (GNN, RAG) and **cross-functional leadership** to take a problem from first interview to a shipped, measured prototype, with a focus on underserved, tier-2/3 Indian contexts.
 
 > *A convincing demo is a starting point. Reliability, measurable value and real-world validation make a product credible.*
 
-<br/>
+<img src="assets/impact.svg" width="100%" alt="200+ user interviews, 20+ engineers led, 500+ participants, 1 lakh rupees sponsorship raised"/>
 
-<!-- ============ HOW I WORK ============ -->
-## ⚙️ How I Work
+<img src="assets/h-how.svg" width="100%" alt="How I work"/>
 
-```mermaid
-flowchart LR
-    A[🔍 Problem<br/>discovery] --> B[🗣️ User<br/>research]
-    B --> C[📐 Requirements<br/>& metrics]
-    C --> D[🛠️ Build<br/>prototype]
-    D --> E[🧪 Validate<br/>with data]
-    E -->|iterate| B
-    E --> F[🚀 Ship]
-    style A fill:#0f172a,stroke:#06b6d4,color:#fff
-    style B fill:#0f172a,stroke:#06b6d4,color:#fff
-    style C fill:#0f172a,stroke:#06b6d4,color:#fff
-    style D fill:#0f172a,stroke:#4338ca,color:#fff
-    style E fill:#0f172a,stroke:#4338ca,color:#fff
-    style F fill:#4338ca,stroke:#06b6d4,color:#fff
-```
+<img src="assets/workflow.svg" width="100%" alt="Problem discovery, user research, requirements and metrics, build prototype, validate with data, ship and measure"/>
 
-<br/>
+<img src="assets/h-exp.svg" width="100%" alt="Experience"/>
 
-<!-- ============ PROJECTS ============ -->
-## 🚀 Featured Projects
+<img src="assets/timeline.svg" width="100%" alt="Timeline: ParkinToday, Turbonites, Upskillmate, LICET GRAIT, LICET Pattarai"/>
+
+| Role | Where | Impact |
+|---|---|---|
+| **Associate Product Manager Intern** · Jun – Jul 2026 | Upskillmate (Edu-tech) | Ran competitor research, market-gap analysis and feature benchmarking to recommend the product direction for new programming course modules |
+| **President** · Jul 2026 – present | LICET GRAIT Club | Directed cross-functional operations and led **FLAIR 2K26**, the flagship symposium: 8 sub-events, 500+ participants, **₹1,00,000** raised in sponsorship |
+| **Club Lead** · Oct 2026 – present | LICET Pattarai | Led workshops, hackathons and technical events. Designed **The Rookery**, an 8-week online builder programme (cohorts of 25 to 30, sponsor model with local clinics, NGOs and shops, pre-launch) |
+| **Co-Founder** · Sep 2024 – Jan 2026 | ParkinToday (incubated startup) | Interviewed **200+ people in Chennai**: 78% struggled to find parking and 65% found manual ticketing cumbersome. Used this to shape the roadmap. **1st at ECircle B-Pitch**, 5th at KSR Business Pitch, pitched to investors at Pitch to I (Venture Immersive) |
+| **Team Captain** · Feb 2025 – Jan 2026 | Turbonites (SAEISS EFWDC) | Led **20+ engineers across 4 disciplines** to design and build an electric four-wheeler. **3rd place**, Chairman's Special Category (best design), national level |
+
+**Also:** Convenor, Idea Café (IIC), running a research programme that pairs faculty pursuing PhDs with UG students to co-author research articles · Operations Manager for the Speak with Ikigai and FlutterFlow communities.
+
+<img src="assets/h-projects.svg" width="100%" alt="Key projects"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 EazyLogs
-**Offline-first billing & ops for small businesses**
+### Vina
+**ERP for Indian SMBs**
 
-Local-first workflows with optional sync, built to prevent silent data overwrites on patchy networks.
+Low-code GST billing and inventory platform with automated UPI reconciliation and Credit Pass scoring. Designed to work offline on low-end devices.
 
-`Flutter` `Dart` `SQLite`
+`Flutter` `Offline-first` `GST` `UPI`
 
-[🔗 Live prototype](https://eazylogs.vercel.app/)
+[Repo](https://github.com/Jos-zenith/VIna)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 EngineerFit
-**Psychometric job profiling for tier-2/3 engineers**
+### Trustify
+**Payment risk layer (unit economics)**
 
-IRT-based readiness scoring. Case study: **+20% shortlisting efficiency** vs keyword matching.
-
-`React` `Supabase` `TypeScript`
-
-[🔗 Repo](https://github.com/Jos-zenith/engineerfit_)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔎 Trustify
-**Hybrid payment-fraud detection**
-
-Rules + Graph Isomorphism Network to flag P2P mule networks, with Kafka/Kinesis micro-batching and a **SHA-256 hash-chained audit ledger**.
+GNN and detectors intercept mule-account transactions and fake merchant payouts, with an automated decision router for settlement holds, tamper-evident audit trails and regulatory reporting.
 
 `PyTorch Geometric` `FastAPI` `Kafka`
 
 </td>
-<td width="50%" valign="top">
-
-### ❤️ Cardiac Arrhythmia Research
-**Noisy single-lead ECG beat detection**
-
-Signal filtering + lightweight ML with an embedded target. *Research prototype, not a clinically validated device.*
-
-`Python` `Signal Processing` `ESP32`
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 Uzhavan
-**Agri weather-risk monitoring**
+### EngineerFit
+**EdTech assessments for hiring**
 
-Risk scoring with uncertainty, alerts and an officer-oriented workflow.
+Full-stack platform that standardises engineering-candidate assessments and generates skill-fit reports for hiring teams. IRT-based scoring, with a case study showing **+20% shortlisting efficiency** vs keyword matching.
 
-`TypeScript`
+`React` `Supabase` `TypeScript`
 
-[🔗 Repo](https://github.com/Jos-zenith/uzhavan)
+[Repo](https://github.com/Jos-zenith/engineerfit_)
 
 </td>
 <td width="50%" valign="top">
 
-### 🅿️ ParkInToday
-**Smart parking startup** (Co-Founder & CTO)
+### The Rookery
+**8-week online builder programme**
 
-Built from **200+ user conversations** in Chennai: live occupancy, discovery, booking, payments.
+Cohorts of 25 to 30 with a sponsor model built around local clinics, NGOs and shops. Pre-launch.
 
-`Product` `IoT`
+`Programme design` `Community`
 
-[🔗 Overview](https://parkin-olive.vercel.app/)
+[Repo](https://github.com/Jos-zenith/rookery)
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+**Also shipped:** [CompIntel](https://github.com/Jos-zenith/Comp-Intel) (B2B salary compensation) · [Vict](https://github.com/Jos-zenith/vict) (Emotional Fingerprinting Cipher) · [Uzhavan](https://github.com/Jos-zenith/uzhavan) (agri weather-risk monitoring) · [**all 47 repos**](https://github.com/Jos-zenith?tab=repositories)
 
-[**📂 Browse all repositories →**](https://github.com/Jos-zenith?tab=repositories)
+<img src="assets/h-wins.svg" width="100%" alt="Achievements"/>
 
-</div>
-
-<br/>
-
-<!-- ============ TOOLKIT ============ -->
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,dart,postgres&theme=dark" alt="languages"/>
-
-**Web & Apps**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,flutter,supabase,fastapi,tailwind&theme=dark" alt="web"/>
-
-**AI / Data / Embedded**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,sqlite,kafka,arduino,raspberrypi,unity&theme=dark" alt="ai"/>
-
-**Product & Design Tools**<br/>
-<img src="https://skillicons.dev/icons?i=figma,notion,jira,postman,vscode,androidstudio&theme=dark" alt="tools"/>
-
-<sub>Reflects areas I've worked with or explored, not equal depth in every tool.</sub>
-
-</div>
-
-<br/>
-
-<!-- ============ LEADERSHIP ============ -->
-## 🏆 Leadership & Milestones
-
-```mermaid
-timeline
-    title Journey so far
-    2024 : Co-founded ParkInToday
-    2025 : Captain, Turbonites (EFWDC '25)
-         : 3rd place, Chairman's Special Category (Best Design)
-         : AI & ML Intern, IBM SkillsBuild x Edunet
-    2026 : President, LICET GRAIT
-         : Design Spark Challenge '26
-         : Club Lead, LICET Pattarai
-         : Student Convener, Idea Cafe (IIC)
-```
-
-| Role | Where | What I did |
+| Result | Event | Project |
 |---|---|---|
-| 🌱 **Club Lead** | LICET Pattarai | Founded a daily build-and-mentoring activity solving real problems with design thinking |
-| 🎓 **President** | LICET GRAIT | Run department ops and flagship symposium end to end |
-| 🧪 **Student Convener** | LICET IIC · Idea Cafe | Programme taking members from research questions to proposals |
-| 🏎️ **Team Captain** | Turbonites · SAEISS EFWDC '25 | Led 20+ people building an electric four-wheeler |
+| 🥇 1st | Envision '23 | Gesture-controlled wheelchair |
+| 🥇 1st | Stateless x Tenori '26 | Waste detection and on-chain efficiency |
+| 🥈 2nd | INDIA@2047 | Glaucoma monitor |
+| 4th | ImpactX 2.0 | Cab-driver ride-hailing system |
+| 🥉 3rd | SAEISS EFWDC (Turbonites) | Electric four-wheeler, best design |
 
-<br/>
+**Design Spark Challenge '26** (Purple Fabric AI): RAG-based grading and study assistant for faculty rubrics · **Magis NextgenX 1.0** alumnus (Cambridge-certified bootcamp)
 
-<!-- ============ STATS ============ -->
-## 📊 GitHub Analytics
+<img src="assets/h-stack.svg" width="100%" alt="Skills"/>
 
-<div align="center">
+<img src="assets/stack.svg" width="100%" alt="Skills: product and strategy, data, languages and frameworks, tools"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Jos-zenith&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=06b6d4&icon_color=4338ca" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jos-zenith&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=06b6d4" alt="top langs"/>
-
-<img src="https://streak-stats.demolab.com/?user=Jos-zenith&theme=tokyonight&hide_border=true&background=0f172a&ring=06b6d4&fire=4338ca&currStreakLabel=06b6d4" alt="streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jos-zenith&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=06b6d4&line=4338ca&point=ffffff&area=true" alt="activity graph" width="100%"/>
-
-</div>
-
-<br/>
-
-<!-- ============ CERTS ============ -->
-## 📜 Certifications
-
-![ARR/Churn/LTV](https://img.shields.io/badge/B2B%20SaaS%20Metrics-Udemy-a435f0?style=flat-square)
-![PSPO](https://img.shields.io/badge/PSPO%20I%20Prep-Udemy-a435f0?style=flat-square)
-![AI4PM](https://img.shields.io/badge/AI%20for%20Product%20Managers-Alison-0f172a?style=flat-square)
-![Agile BA](https://img.shields.io/badge/Agile%20Business%20Analyst-Udemy-a435f0?style=flat-square)
-![AI](https://img.shields.io/badge/AI%20Masterclass-Udemy-a435f0?style=flat-square)
-
-<br/>
-
-<!-- ============ NOW ============ -->
-## 🎯 Currently Working Towards
-
-- 🔌 Dependable, offline-capable software for real operating environments
-- 🫀 Edge ML that is measurable, resource-aware and robust to noisy inputs
-- 📈 Sharper product judgment through user evidence, clear metrics and fast experiments
-- 🧱 Turning prototypes into systems that survive realistic testing, not just a demo
-
-<br/>
-
-<!-- ============ CONNECT ============ -->
-## 🤝 Let's Connect
-
-Open to collaborating on **applied AI, IoT, product engineering, developer tools and practical research**.
+<img src="assets/h-stats.svg" width="100%" alt="GitHub analytics"/>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-4338ca?style=for-the-badge)](https://ejos-zenith.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/zenithjoshua-7178a623a)
-[![Email](https://img.shields.io/badge/📬_Email-EA4335?style=for-the-badge)](mailto:joshuajzenith@gmail.com)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Jos-zenith&show_icons=true&hide_border=true&bg_color=F3FAFA&title_color=2E7F82&text_color=12393B&icon_color=7BC4C4" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jos-zenith&layout=compact&hide_border=true&bg_color=F3FAFA&title_color=2E7F82&text_color=12393B" alt="Top languages"/>
 
-<br/>
+<img src="https://streak-stats.demolab.com/?user=Jos-zenith&hide_border=true&background=F3FAFA&ring=7BC4C4&fire=2E7F82&currStreakLabel=2E7F82&currStreakNum=12393B&sideNums=12393B&sideLabels=2E7F82&dates=4F7A7C" alt="Contribution streak"/>
 
-*Build with intent. Measure what matters. Be honest about what isn't proven yet.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06b6d4,50:4338ca,100:0f172a&section=footer" width="100%" alt="footer"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jos-zenith&hide_border=true&bg_color=F3FAFA&color=2E7F82&line=7BC4C4&point=12393B&area=true&area_color=B4E0E0" alt="Activity graph" width="100%"/>
 
 </div>
+
+<img src="assets/h-certs.svg" width="100%" alt="Certifications"/>
+
+![B2B SaaS Metrics](https://img.shields.io/badge/B2B%20SaaS%20Metrics-7BC4C4?style=flat-square&labelColor=12393B)
+![Mixpanel](https://img.shields.io/badge/Mixpanel-Product%20Analytics-7BC4C4?style=flat-square&labelColor=12393B)
+![HubSpot](https://img.shields.io/badge/HubSpot-Inbound%20%2B%20Sales-7BC4C4?style=flat-square&labelColor=12393B)
+![AI for PMs](https://img.shields.io/badge/AI%20for%20Product%20Managers-7BC4C4?style=flat-square&labelColor=12393B)
+![Cross-Border Payments](https://img.shields.io/badge/Cross--Border%20Payments-7BC4C4?style=flat-square&labelColor=12393B)
+![PSPO I](https://img.shields.io/badge/PSPO%20I-in%20preparation-B4E0E0?style=flat-square&labelColor=12393B)
+
+<img src="assets/h-now.svg" width="100%" alt="Currently exploring"/>
+
+- **Agentic B2B SaaS product-market-fit analysis**, my current research interest
+- Dependable, offline-capable software for real operating environments
+- Sharper product judgment through user evidence, clear metrics and fast experiments
+- Turning prototypes into systems that survive realistic testing, not just a demo
+
+<img src="assets/h-connect.svg" width="100%" alt="Let's connect"/>
+
+Open to **Product Management** roles and to collaborating on applied AI, product engineering and practical research. Reach me on [LinkedIn](https://www.linkedin.com/in/zenithjoshua-7178a623a), by [email](mailto:joshuajzenith@gmail.com), or through my [portfolio](https://ejos-zenith.vercel.app/).
+
+<img src="assets/footer.svg" width="100%" alt="Build with intent. Measure what matters. Be honest about what isn't proven yet."/>
