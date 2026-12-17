@@ -15,8 +15,6 @@ Final-year **B.Tech IT** student (2027) at **Loyola-ICAM College of Engineering 
 
 > *A convincing demo is a starting point. Reliability, measurable value and real-world validation make a product credible.*
 
-<img src="assets/impact.svg" width="100%" alt="200+ user interviews, 20+ engineers led, 500+ participants, 1 lakh rupees sponsorship raised"/>
-
 <img src="assets/h-how.svg" width="100%" alt="How I work"/>
 
 <img src="assets/workflow.svg" width="100%" alt="Problem discovery, user research, requirements and metrics, build prototype, validate with data, ship and measure"/>
